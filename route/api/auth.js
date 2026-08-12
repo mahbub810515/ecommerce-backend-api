@@ -3,7 +3,7 @@ const { regestrationController, loginController } = require("../../controller/au
 
 const router = express.Router();
 http://localhost:8080/api/auth/registration
-router.get("/registration",regestrationController)
+router.post("/registration",regestrationController)
 http://localhost:8080/api/v1/auth/login
 router.get("/login",loginController)
 

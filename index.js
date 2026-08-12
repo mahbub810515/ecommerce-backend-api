@@ -4,6 +4,8 @@ const { dbConfig } = require("./config/db");
 const app =express();
 const port = process.env.PORT;
 
+app.use(express.json());
+
 dbConfig()
 http://localhost:8080/
 app.use("/",require('./route/index'))
