@@ -1,8 +1,8 @@
-exports.regestrationController= (req,res)=>{
-    let {name,email,password}=req.body;
-    res.send(`name:${name} email:${email} pass:${password}`)
-    console.log(req.body)
-};
+const { asyncHandler } = require("../utils/asyncHandler");
+
+exports.regestrationController= asyncHandler((req,res)=>{    
+    res.send(req.body)
+})
 exports.loginController= (req,res)=>{
     res.send("login done")
 };
